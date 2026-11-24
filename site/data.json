@@ -1,14 +1,14 @@
 {
  "war_start": "2026-02-27",
- "generated": "2026-11-17",
+ "generated": "2026-11-24",
  "costs": {
-  "gas": 474.88,
+  "gas": 485.62,
   "food": -14.21,
   "energy": -5.63,
-  "total": 455.04
+  "total": 465.77
  },
  "gas": {
-  "total": 474.8775350220873,
+  "total": 485.6154538261738,
   "series": [
    {
     "date": "2026-02-23",
@@ -204,21 +204,26 @@
     "date": "2026-11-16",
     "actual": 3.805,
     "counterfactual": 2.97
+   },
+   {
+    "date": "2026-11-23",
+    "actual": 3.642,
+    "counterfactual": 2.877
    }
   ],
   "baseline_date": "2026-02-23",
   "baseline_price": 2.937,
-  "latest_date": "2026-11-16",
-  "latest_price": 3.805,
+  "latest_date": "2026-11-23",
+  "latest_price": 3.642,
   "peak_date": "2026-05-11",
   "peak_price": 4.5,
   "gallons_per_month": 60.8,
-  "aaa_latest": 3.7818,
+  "aaa_latest": 3.6149,
   "source": "EIA API v2 (EMM_EPMR_PTE_NUS_DPG)"
  },
  "gas_regions": {
   "NUS": {
-   "total": 474.8775350220873,
+   "total": 485.6154538261738,
    "series": [
     {
      "date": "2026-02-23",
@@ -414,16 +419,21 @@
      "date": "2026-11-16",
      "actual": 3.805,
      "counterfactual": 2.97
+    },
+    {
+     "date": "2026-11-23",
+     "actual": 3.642,
+     "counterfactual": 2.877
     }
    ],
    "baseline_date": "2026-02-23",
    "baseline_price": 2.937,
-   "latest_date": "2026-11-16",
-   "latest_price": 3.805,
+   "latest_date": "2026-11-23",
+   "latest_price": 3.642,
    "peak_date": "2026-05-11",
    "peak_price": 4.5,
    "gallons_per_month": 60.8,
-   "aaa_latest": 3.7818,
+   "aaa_latest": 3.6149,
    "source": "EIA API v2 (EMM_EPMR_PTE_NUS_DPG)",
    "label": "US average"
   },
@@ -632,7 +642,8 @@
    "latest_price": 3.908,
    "peak_date": "2026-05-18",
    "peak_price": 4.489,
-   "label": "New England (PADD 1A)"
+   "label": "New England (PADD 1A)",
+   "stale": true
   },
   "R1Y": {
    "total": 504.2561023894615,
@@ -839,7 +850,8 @@
    "latest_price": 4.064,
    "peak_date": "2026-05-11",
    "peak_price": 4.534,
-   "label": "Central Atlantic (PADD 1B)"
+   "label": "Central Atlantic (PADD 1B)",
+   "stale": true
   },
   "R1Z": {
    "total": 467.894863836367,
@@ -1046,7 +1058,8 @@
    "latest_price": 3.436,
    "peak_date": "2026-09-28",
    "peak_price": 4.195,
-   "label": "Lower Atlantic (PADD 1C)"
+   "label": "Lower Atlantic (PADD 1C)",
+   "stale": true
   },
   "R20": {
    "total": 526.4032423428479,
@@ -1253,7 +1266,8 @@
    "latest_price": 3.604,
    "peak_date": "2026-05-11",
    "peak_price": 4.405,
-   "label": "Midwest (PADD 2)"
+   "label": "Midwest (PADD 2)",
+   "stale": true
   },
   "R30": {
    "total": 465.4980488328584,
@@ -1460,7 +1474,8 @@
    "latest_price": 3.293,
    "peak_date": "2026-05-25",
    "peak_price": 3.989,
-   "label": "Gulf Coast (PADD 3)"
+   "label": "Gulf Coast (PADD 3)",
+   "stale": true
   },
   "R40": {
    "total": 535.2945857294014,
@@ -1667,7 +1682,8 @@
    "latest_price": 3.696,
    "peak_date": "2026-05-18",
    "peak_price": 4.587,
-   "label": "Rocky Mountain (PADD 4)"
+   "label": "Rocky Mountain (PADD 4)",
+   "stale": true
   },
   "R50": {
    "total": 407.55402726171957,
@@ -1874,7 +1890,8 @@
    "latest_price": 4.933,
    "peak_date": "2026-10-05",
    "peak_price": 5.727,
-   "label": "West Coast (PADD 5)"
+   "label": "West Coast (PADD 5)",
+   "stale": true
   },
   "SCA": {
    "total": 453.89788614085836,
@@ -2081,7 +2098,8 @@
    "latest_price": 5.387,
    "peak_date": "2026-10-05",
    "peak_price": 6.227,
-   "label": "California"
+   "label": "California",
+   "stale": true
   },
   "SCO": {
    "total": 584.6187241294433,
@@ -2288,7 +2306,8 @@
    "latest_price": 3.513,
    "peak_date": "2026-05-18",
    "peak_price": 4.618,
-   "label": "Colorado"
+   "label": "Colorado",
+   "stale": true
   },
   "SFL": {
    "total": 476.03293638639565,
@@ -2495,7 +2514,8 @@
    "latest_price": 3.525,
    "peak_date": "2026-05-11",
    "peak_price": 4.305,
-   "label": "Florida"
+   "label": "Florida",
+   "stale": true
   },
   "SMA": {
    "total": 487.32097609329685,
@@ -2702,7 +2722,8 @@
    "latest_price": 3.872,
    "peak_date": "2026-05-18",
    "peak_price": 4.448,
-   "label": "Massachusetts"
+   "label": "Massachusetts",
+   "stale": true
   },
   "SMN": {
    "total": 543.0311818333616,
@@ -2909,7 +2930,8 @@
    "latest_price": 3.608,
    "peak_date": "2026-05-18",
    "peak_price": 4.344,
-   "label": "Minnesota"
+   "label": "Minnesota",
+   "stale": true
   },
   "SNY": {
    "total": 521.6836346547445,
@@ -3116,7 +3138,8 @@
    "latest_price": 4.063,
    "peak_date": "2026-05-18",
    "peak_price": 4.522,
-   "label": "New York"
+   "label": "New York",
+   "stale": true
   },
   "SOH": {
    "total": 413.22145546539804,
@@ -3717,257 +3740,257 @@
   "AK": {
    "name": "Alaska",
    "area": "R50",
-   "aaa": 4.4116
+   "aaa": 4.217
   },
   "AL": {
    "name": "Alabama",
    "area": "R30",
-   "aaa": 3.4477
+   "aaa": 3.2913
   },
   "AR": {
    "name": "Arkansas",
    "area": "R30",
-   "aaa": 3.4449
+   "aaa": 3.2391
   },
   "AZ": {
    "name": "Arizona",
    "area": "R50",
-   "aaa": 4.0239
+   "aaa": 3.8758
   },
   "CA": {
    "name": "California",
    "area": "SCA",
-   "aaa": 5.5438
+   "aaa": 5.4377
   },
   "CO": {
    "name": "Colorado",
    "area": "SCO",
-   "aaa": 3.6605
+   "aaa": 3.3976
   },
   "CT": {
    "name": "Connecticut",
    "area": "R1X",
-   "aaa": 3.998
+   "aaa": 3.8818
   },
   "DC": {
    "name": "District of Columbia",
    "area": "R1Y",
-   "aaa": 4.1367
+   "aaa": 4.0425
   },
   "DE": {
    "name": "Delaware",
    "area": "R1Y",
-   "aaa": 3.7554
+   "aaa": 3.6329
   },
   "FL": {
    "name": "Florida",
    "area": "SFL",
-   "aaa": 3.563
+   "aaa": 3.4286
   },
   "GA": {
    "name": "Georgia",
    "area": "R1Z",
-   "aaa": 3.3047
+   "aaa": 3.1531
   },
   "HI": {
    "name": "Hawaii",
    "area": "R50",
-   "aaa": 5.5967
+   "aaa": 5.586
   },
   "IA": {
    "name": "Iowa",
    "area": "R20",
-   "aaa": 3.5966
+   "aaa": 3.3826
   },
   "ID": {
    "name": "Idaho",
    "area": "R40",
-   "aaa": 4.0513
+   "aaa": 3.8501
   },
   "IL": {
    "name": "Illinois",
    "area": "R20",
-   "aaa": 4.1193
+   "aaa": 3.8343
   },
   "IN": {
    "name": "Indiana",
    "area": "R20",
-   "aaa": 3.2747
+   "aaa": 2.9743
   },
   "KS": {
    "name": "Kansas",
    "area": "R20",
-   "aaa": 3.5502
+   "aaa": 3.381
   },
   "KY": {
    "name": "Kentucky",
    "area": "R20",
-   "aaa": 3.5308
+   "aaa": 3.3053
   },
   "LA": {
    "name": "Louisiana",
    "area": "R30",
-   "aaa": 3.3923
+   "aaa": 3.2246
   },
   "MA": {
    "name": "Massachusetts",
    "area": "SMA",
-   "aaa": 3.9321
+   "aaa": 3.7853
   },
   "MD": {
    "name": "Maryland",
    "area": "R1Y",
-   "aaa": 3.7747
+   "aaa": 3.6464
   },
   "ME": {
    "name": "Maine",
    "area": "R1X",
-   "aaa": 3.9958
+   "aaa": 3.834
   },
   "MI": {
    "name": "Michigan",
    "area": "R20",
-   "aaa": 3.7459
+   "aaa": 3.674
   },
   "MN": {
    "name": "Minnesota",
    "area": "SMN",
-   "aaa": 3.652
+   "aaa": 3.4329
   },
   "MO": {
    "name": "Missouri",
    "area": "R20",
-   "aaa": 3.4807
+   "aaa": 3.3076
   },
   "MS": {
    "name": "Mississippi",
    "area": "R30",
-   "aaa": 3.5088
+   "aaa": 3.3579
   },
   "MT": {
    "name": "Montana",
    "area": "R40",
-   "aaa": 3.6212
+   "aaa": 3.471
   },
   "NC": {
    "name": "North Carolina",
    "area": "R1Z",
-   "aaa": 3.085
+   "aaa": 2.9719
   },
   "ND": {
    "name": "North Dakota",
    "area": "R20",
-   "aaa": 3.6578
+   "aaa": 3.4709
   },
   "NE": {
    "name": "Nebraska",
    "area": "R20",
-   "aaa": 3.7078
+   "aaa": 3.5419
   },
   "NH": {
    "name": "New Hampshire",
    "area": "R1X",
-   "aaa": 3.9417
+   "aaa": 3.8106
   },
   "NJ": {
    "name": "New Jersey",
    "area": "R1Y",
-   "aaa": 3.918
+   "aaa": 3.7881
   },
   "NM": {
    "name": "New Mexico",
    "area": "R30",
-   "aaa": 3.5904
+   "aaa": 3.4391
   },
   "NV": {
    "name": "Nevada",
    "area": "R50",
-   "aaa": 4.8785
+   "aaa": 4.669
   },
   "NY": {
    "name": "New York",
    "area": "SNY",
-   "aaa": 4.1173
+   "aaa": 3.9938
   },
   "OH": {
    "name": "Ohio",
    "area": "SOH",
-   "aaa": 3.3845
+   "aaa": 3.006
   },
   "OK": {
    "name": "Oklahoma",
    "area": "R20",
-   "aaa": 3.3113
+   "aaa": 3.0756
   },
   "OR": {
    "name": "Oregon",
    "area": "R50",
-   "aaa": 4.4269
+   "aaa": 4.265
   },
   "PA": {
    "name": "Pennsylvania",
    "area": "R1Y",
-   "aaa": 4.2012
+   "aaa": 4.0546
   },
   "RI": {
    "name": "Rhode Island",
    "area": "R1X",
-   "aaa": 3.8142
+   "aaa": 3.6548
   },
   "SC": {
    "name": "South Carolina",
    "area": "R1Z",
-   "aaa": 3.3462
+   "aaa": 3.1852
   },
   "SD": {
    "name": "South Dakota",
    "area": "R20",
-   "aaa": 3.6761
+   "aaa": 3.4262
   },
   "TN": {
    "name": "Tennessee",
    "area": "R20",
-   "aaa": 3.4079
+   "aaa": 3.2486
   },
   "TX": {
    "name": "Texas",
    "area": "STX",
-   "aaa": 3.2518
+   "aaa": 3.1039
   },
   "UT": {
    "name": "Utah",
    "area": "R40",
-   "aaa": 4.0303
+   "aaa": 3.8273
   },
   "VA": {
    "name": "Virginia",
    "area": "R1Z",
-   "aaa": 3.6834
+   "aaa": 3.5599
   },
   "VT": {
    "name": "Vermont",
    "area": "R1X",
-   "aaa": 4.0805
+   "aaa": 3.904
   },
   "WA": {
    "name": "Washington",
    "area": "SWA",
-   "aaa": 4.793
+   "aaa": 4.6298
   },
   "WI": {
    "name": "Wisconsin",
    "area": "R20",
-   "aaa": 3.5883
+   "aaa": 3.3511
   },
   "WV": {
    "name": "West Virginia",
    "area": "R1Z",
-   "aaa": 3.8624
+   "aaa": 3.6841
   },
   "WY": {
    "name": "Wyoming",
    "area": "R40",
-   "aaa": 3.8703
+   "aaa": 3.732
   }
  },
  "diesel": {
@@ -4166,16 +4189,21 @@
     "date": "2026-11-16",
     "actual": 5.937,
     "counterfactual": 3.985
+   },
+   {
+    "date": "2026-11-23",
+    "actual": 5.695,
+    "counterfactual": 3.947
    }
   ],
   "baseline_date": "2026-02-23",
   "baseline_price": 3.809,
-  "latest_date": "2026-11-16",
-  "latest_price": 5.937,
+  "latest_date": "2026-11-23",
+  "latest_price": 5.695,
   "peak_date": "2026-09-21",
   "peak_price": 6.529,
-  "since_war_pct": 55.9,
-  "vs_cf_pct": 49.0
+  "since_war_pct": 49.5,
+  "vs_cf_pct": 44.3
  },
  "food": {
   "total": -14.213126004104774,
@@ -4375,9 +4403,9 @@
  "market": {
   "base_date": "2026-02-27",
   "base": 6878.88,
-  "latest_date": "2026-11-16",
-  "latest": 7416.59,
-  "gain_pct": 0.07816824831949387,
+  "latest_date": "2026-11-20",
+  "latest": 6910.39,
+  "gain_pct": 0.004580687553787932,
   "series": [
    {
     "date": "2026-02-20",
@@ -5126,6 +5154,22 @@
    {
     "date": "2026-11-16",
     "close": 7416.59
+   },
+   {
+    "date": "2026-11-17",
+    "close": 7340.53
+   },
+   {
+    "date": "2026-11-18",
+    "close": 7323.63
+   },
+   {
+    "date": "2026-11-19",
+    "close": 7175.83
+   },
+   {
+    "date": "2026-11-20",
+    "close": 6910.39
    }
   ]
  },
